@@ -22,3 +22,10 @@
 Homestead.json
 Homestead.yaml
 Thumbs.db
+/.impeccable/config.local.json
+/.impeccable/hook.cache.json
+/.impeccable/mocks
+/.impeccable/questions
+/.impeccable/reference
+/.impeccable/review
+/.impeccable/shots

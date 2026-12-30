@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-30T04:26:00Z",
+  "title": "Design System: Práctica ICFES",
+  "extensions": {
+    "colorMeta": {
+      "amber": {
+        "role": "primary",
+        "displayName": "Ámbar de Lámpara",
+        "canonical": "#F59E0B",
+        "tonalRamp": ["#451A03", "#78350F", "#B45309", "#D97706", "#F59E0B", "#FBBF24", "#FCD34D", "#FEF3C7"]
+      },
+      "emerald": {
+        "role": "secondary",
+        "displayName": "Esmeralda de Acierto",
+        "canonical": "#34D399",
+        "tonalRamp": ["#022C22", "#064E3B", "#047857", "#10B981", "#34D399", "#6EE7B7", "#A7F3D0", "#ECFDF5"]
+      },
+      "rose": {
+        "role": "secondary",
+        "displayName": "Rosa de Revisión",
+        "canonical": "#FB7185",
+        "tonalRamp": ["#4C0519", "#881337", "#BE123C", "#E11D48", "#FB7185", "#FDA4AF", "#FECDD3", "#FFF1F2"]
+      },
+      "obsidian": {
+        "role": "neutral",
+        "displayName": "Obsidiana",
+        "canonical": "#0B0F17",
+        "tonalRamp": ["#06080D", "#0B0F17", "#0F1520", "#131A26", "#1B2434", "#1E293B", "#334155", "#64748B"]
+      },
+      "ice": {
+        "role": "neutral",
+        "displayName": "Hielo",
+        "canonical": "#F8FAFC",
+        "tonalRamp": ["#475569", "#64748B", "#94A3B8", "#CBD5E1", "#E2E8F0", "#F1F5F9", "#F8FAFC", "#FFFFFF"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display Geométrico", "purpose": "Titular principal de portada." },
+      "headline": { "displayName": "Encabezado de Área", "purpose": "Títulos de páginas de práctica y acceso." },
+      "title": { "displayName": "Título de Panel", "purpose": "Enunciados de preguntas y subtítulos." },
+      "body": { "displayName": "Lectura de Cuerpo", "purpose": "Textos de comprensión lectora, opciones y explicaciones." },
+      "mono": { "displayName": "Datos Tabulares", "purpose": "Reloj de simulacro, tiempos y teclas A–D." }
+    },
+    "shadows": [
+      {
+        "name": "studio-panel-depth",
+        "value": "0 20px 44px -24px rgba(0, 0, 0, 0.7)",
+        "purpose": "Elevación sutil de paneles de práctica y acceso sobre obsidiana."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-studio",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Transición suave en botones y filas de áreas."
+      }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "lg", "value": "1024px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Amber Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Acción principal de alto contraste en ámbar cálido sobre texto obsidiana.",
+      "html": "<button class=\"ds-btn-amber\">Practicar Lectura crítica →</button>",
+      "css": ".ds-btn-amber { display: inline-flex; align-items: center; gap: 10px; padding: 14px 24px; background: #F59E0B; color: #0B0F17; border: 1px solid #F59E0B; border-radius: 10px; font-family: 'Public Sans', sans-serif; font-weight: 700; font-size: 15px; cursor: pointer; transition: background 180ms ease, transform 200ms cubic-bezier(0.16,1,0.3,1); } .ds-btn-amber:hover { background: #D97706; border-color: #D97706; transform: translateY(-1px); } .ds-btn-amber:focus-visible { outline: 2px solid #F59E0B; outline-offset: 3px; }"
+    },
+    {
+      "name": "Secondary Studio Button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Acción secundaria sobre grafito con borde de pizarra.",
+      "html": "<button class=\"ds-btn-studio\">Crear cuenta gratis</button>",
+      "css": ".ds-btn-studio { display: inline-flex; align-items: center; gap: 10px; padding: 14px 22px; background: #131A26; color: #F8FAFC; border: 1px solid #334155; border-radius: 10px; font-family: 'Public Sans', sans-serif; font-weight: 600; font-size: 15px; cursor: pointer; transition: background 180ms ease, border-color 180ms ease; } .ds-btn-studio:hover { background: #1B2434; border-color: #94A3B8; }"
+    },
+    {
+      "name": "Studio Input",
+      "kind": "input",
+      "refersTo": "input-studio",
+      "description": "Campo de texto oscuro hundido con foco en ámbar.",
+      "html": "<input class=\"ds-input-studio\" type=\"email\" placeholder=\"tu-correo@ejemplo.com\" />",
+      "css": ".ds-input-studio { width: 100%; max-width: 320px; padding: 13px 16px; background: #0F1520; color: #F8FAFC; border: 1px solid #334155; border-radius: 10px; font-family: 'Public Sans', sans-serif; font-size: 15px; caret-color: #F59E0B; } .ds-input-studio::placeholder { color: #94A3B8; } .ds-input-studio:focus { border-color: #F59E0B; box-shadow: 0 0 0 3px rgba(245,158,11,0.16); outline: none; }"
+    },
+    {
+      "name": "Area Selector Row",
+      "kind": "nav",
+      "refersTo": "studio-panel",
+      "description": "Fila interactiva de área oficial Saber 11 con punto de color y tiempo sugerido.",
+      "html": "<a class=\"ds-area-row\" href=\"#\"><span class=\"ds-dot\"></span><span class=\"ds-num\">01</span><span class=\"ds-name\">Lectura crítica</span><span class=\"ds-time\">65 min →</span></a>",
+      "css": ".ds-area-row { display: flex; align-items: center; gap: 12px; padding: 14px 16px; background: #1B2434; border: 1px solid #F59E0B; border-radius: 12px; color: #F8FAFC; text-decoration: none; font-family: 'Public Sans', sans-serif; } .ds-dot { width: 10px; height: 10px; border-radius: 999px; background: #F59E0B; } .ds-num { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #94A3B8; } .ds-name { flex: 1; font-weight: 600; font-size: 16px; } .ds-time { font-family: 'JetBrains Mono', monospace; font-size: 12px; color: #F59E0B; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Estudio Nocturno de Enfoque",
+    "overview": "Práctica ICFES es una estación moderna de estudio en modo oscuro diseñada para estudiantes colombianos de grados 10° y 11° que preparan el examen Saber 11 desde el celular o el computador. Su superficie de grafito profundo elimina el deslumbramiento en sesiones prolongadas, mientras un acento ámbar cálido guía la atención hacia la acción principal sin caer en gamificación infantil (laravel-quiz-livewire) ni estéticas vintage.",
+    "keyCharacteristics": [
+      "Jerarquía nítida por capas oscuras (#0B0F17 → #131A26 → #1B2434) con bordes finos de 1px (#1E293B).",
+      "Acento principal en ámbar eléctrico cálido (#F59E0B) con texto oscuro (#0B0F17) para máximo contraste.",
+      "Cinco indicadores cromáticos discretos (ámbar, cielo, rosa, esmeralda y violeta) que identifican cada área oficial del Saber 11.",
+      "Tipografía geométrica contemporánea (Bricolage Grotesque) combinada con lectura limpia (Public Sans) y datos tabulares (JetBrains Mono)."
+    ],
+    "rules": [
+      {
+        "name": "The Lamp-Focus Rule",
+        "body": "El ámbar (#F59E0B) ilumina una sola acción principal y el elemento activo por vista; nunca se usa como fondo de secciones extensas ni como brillo neón decorativo.",
+        "section": "colors"
+      },
+      {
+        "name": "The No-Kicker Rule",
+        "body": "Los titulares abren cada sección directamente sin etiquetas en mayúsculas flotando encima.",
+        "section": "typography"
+      }
+    ],
+    "dos": [
+      "Do mantener contraste ≥ 4.5:1 en todo texto sobre fondos oscuros (#F8FAFC, #E2E8F0, #94A3B8).",
+      "Do acompañar siempre los estados de respuesta correcta (emerald) o incorrecta (rose) con etiqueta textual explícita.",
+      "Do etiquetar claramente los ejercicios de demostración como «Ejemplo ilustrativo» o «Ejercicio ilustrativo»."
+    ],
+    "donts": [
+      "Don't usar botones redondeados tipo cápsula con sombra 3D dura ni estética gamificada (territorio del proyecto padre laravel-quiz-livewire).",
+      "Don't añadir brillos neón difusos ni gradientes arcoíris decorativos sobre el fondo oscuro.",
+      "Don't fabricar puntajes reales de usuarios ni afirmar que el banco completo ya está persistido en base de datos."
+    ]
+  }
+}

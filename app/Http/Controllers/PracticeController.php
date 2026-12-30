@@ -24,6 +24,10 @@ class PracticeController extends Controller
     {
         abort_unless(isset(self::AREAS[$area]), 404);
 
-        return Inertia::render('Practice', ['area' => self::AREAS[$area]]);
+        return Inertia::render('Practice', [
+            'area' => self::AREAS[$area],
+            'slug' => $area,
+            'areas' => self::AREAS,
+        ]);
     }
 }
